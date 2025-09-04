@@ -43,7 +43,7 @@ public class allAboutStrings {
         System.out.println("The Character 'c' is: "+ c);
         System.out.println("The Character 'ch' is: "+ ch);
 
-        // we are checking wether both the string STR and s2 are equal or not
+        // we are checking whether both the string STR and s2 are equal or not
         boolean isEqual ;
         isEqual = str.equals(s2);
         System.out.println("The Words " + str + " and " + s2 + " are equal: " + isEqual);
